@@ -17,7 +17,7 @@ A standalone, touch-friendly communication board. No account, build tools, exter
 - Erase personal choices and settings in Family setup when no longer needed.
 
 ## Clinical use
-Use with his consent and guidance from his care team/AAC specialist. Establish reliable selection/yes/no first; let him rest, offer few choices and confirm intended messages. Do not use an isolated selection as consent, refusal or advance directive. Consult clinicians and a priest about treatment and sacramental questions. The tool does not diagnose, monitor, or send alerts, and does not support eye-gaze hardware. Do not rely on it as the only way to signal urgent needs. Keep a paper backup.
+Use with the consent of the person needing assistance and guidance from their care team/AAC specialist. Establish reliable selection/yes/no first; allow the person to rest, offer few choices and confirm intended messages. Do not use an isolated selection as consent, refusal or advance directive. Consult clinicians and a priest about treatment and sacramental questions. The tool does not diagnose, monitor, or send alerts, and does not support eye-gaze hardware. Do not rely on it as the only way to signal urgent needs. Keep a paper backup.
 
 ## Updating
 Edit the `groups` array in index.html to change the standard phrases. Keep the existing storage key to preserve local personalization. Increment CACHE in sw.js when updating the app shell and verify fresh online and offline loads.
